@@ -129,12 +129,16 @@ Ninguna.
 
 # 28/9
 ### ¿Qué hicimos?
-
+Diagramar el mapa del sitio intercambiando visiones grupales.
+Revisar requisitos. 
+Enlistar tareas (Historias de usuario reescritas como tareas a cumplir)
 
 ### ¿Qué haremos?
-
+Definir el mapa. 
+Designar responsables para subir el contenido. 
 
 ### ¿Qué problemáticas surgieron?
+Comunicación intermitente. 
 
 # 29/9
 ### ¿Qué hicimos?
@@ -172,16 +176,6 @@ Ninguna.
 
 
 ### ¿Qué problemáticas surgieron?
-
-# 03/10
-### ¿Qué hicimos?
-
-
-### ¿Qué haremos?
-
-
-### ¿Qué problemáticas surgieron?
-
 
 ## Review. 
 
