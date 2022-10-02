@@ -142,41 +142,44 @@ Comunicación intermitente.
 
 # 29/9
 ### ¿Qué hicimos?
-
+Convocar a reunión meet. 
+Intercambio de mapas de sitio diversos creados por varios miembros del equipo según su perspectiva. 
 
 ### ¿Qué haremos?
-
+Revisar los mapas del sitio, definir su forma final y diseñarlo. 
+Completar el formulario IEEE830 con los últimos detalles. 
 
 ### ¿Qué problemáticas surgieron?
+Comunicación intermitente. 
 
 # 30/09
-
 ### ¿Qué hicimos?
-
+Damián construyó el mapa del sitio definitivo. 
 
 ### ¿Qué haremos?
-
+Subir la documentación al repositorio y convocar a la review y la retrospective. 
 
 ### ¿Qué problemáticas surgieron?
+Ninguna. 
 
 # 1/10
 ### ¿Qué hicimos?
-
+Sprint review.
+Sprint retrospective. 
 
 ### ¿Qué haremos?
-
+Comunicar en el foro la finalización del sprint 0. 
 
 ### ¿Qué problemáticas surgieron?
+Ninguna.
 
 # 2/10
-### ¿Qué hicimos?
-
-
-### ¿Qué haremos?
-
-
-### ¿Qué problemáticas surgieron?
 
 ## Review. 
+En esta instancia se llegó a la construcción del mapa del sitio teniendo en cuenta los requerimientos de usuario, completamos el repositorio y se cumplió con las tareas en el tiempo asignado, el equipo logró cumplir con los objetivos planteados por el instituto completamente dando paso al sprint 1 con los requerimientos de usuario redactados y listos para convertirse en tareas a llevar a cabo, llegamos a esta instancia con los roles asignados y el sistema de comunicación a distancia aceitado. Hemos conocido a los y las integrantes de equipo, sus ritmos de trabajo y sus preferencias dentro del área de desarrollo web. 
+
 
 ## Retrospective. 
+![SR-58](https://user-images.githubusercontent.com/106680176/193437531-7824e950-5a87-4240-a9ce-5eaf6a83f4fd.png)
+
+
