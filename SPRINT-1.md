@@ -85,7 +85,7 @@ Hay secciones necesarias que necesitamos definir.
 
 ### ¿Qué hicimos?
 Revisión de tareas, incorporación de nuevas actividades. 
-Programación de la base de datos tentativa.
+Inicia la creación de la base de datos/mer/der.
 
 ### ¿Qué haremos?
 Convocatoria a reunión sincrónica. 
@@ -97,10 +97,11 @@ Los tiempos no nos coinciden.
 
 ### ¿Qué hicimos?
 Formulario de contacto en HTML en curso. 
-Footer HTML en curso
+Footer HTML en curso.
+Retoques en el mapa del sitio (repositorio)
 
 ### ¿Qué haremos?
-Armar los diagramas de caso de uso.
+Inicia el armado de los diagramas de caso de uso.
 Esquema relacional para la base de datos. 
 
 ### ¿Qué problemáticas surgieron?
@@ -109,51 +110,71 @@ Ninguna.
 # 12/10
 
 ### ¿Qué hicimos?
+Reunión meet, lineamientos y organización para los próximos días.
+Armado de modelos y esquemas.
+Distribución de tareas finales y consulta de material teórico. 
 
 ### ¿Qué haremos?
+Culminar los diagramas y modelos, programar la base de datos y rellenar/actualizar el formulario ieee830.
 
 ### ¿Qué problemáticas surgieron?
+Asistencia del 50% del equipo, la reunión se graba para el 50% ausente. 
 
 # 13/10
 
 ### ¿Qué hicimos?
+DER, MER, Actualización del repositorio, creación de carpetas M/V/C
 
 ### ¿Qué haremos?
+Convocar a nueva reunión el día 14, de carácter urgente. 
 
 ### ¿Qué problemáticas surgieron?
+Imposibilidad de asistir a la videollamada del 70% del equipo. 
 
 # 14/10
 
 ### ¿Qué hicimos?
+Reunión meet con últimos ajustes, actualización del repositorio en secciones V/M/C esquema relacional y modelos básicos. 
+Creación de los archivos .py 
 
 ### ¿Qué haremos?
+Rellenar el formulario IEEE830.
+Finalizar las tareas asignadas. 
+Revisar el repositorio y los requisitos. 
+Revisar si existen cambios en el aula virtual.  
 
 ### ¿Qué problemáticas surgieron?
+El equipo no estará disponible el fin de semana, deben concluir las tareas antes de domingo 16. 
 
 # 15/10
 
 ### ¿Qué hicimos?
+Actualización del repositorio. 
+Finalización del llenado del formulario con diagramas. 
+Convocatoria a Retrospective. 
 
 ### ¿Qué haremos?
+Review. retrospective. 
+Chequeo de archivos/revisión de tareas cumplidas/en curso/no iniciadas.
 
 ### ¿Qué problemáticas surgieron?
+La convocatoria es escasa. 
 
 # 16/10
 
 ### ¿Qué hicimos?
+Review, retrospective. 
+Últimos retoques en el repositorio. 
 
 ### ¿Qué haremos?
+Preparar los requerimientos para el sprint 2 y continuar con la capacitación.
 
 ### ¿Qué problemáticas surgieron?
-
-# 17/10
-
-### ¿Qué hicimos?
-
-### ¿Qué haremos?
-
-### ¿Qué problemáticas surgieron?
+No logramos buena convocatoria.
 
 # Review.
+En esta instancia se llegó a cubrir la totalidad de las tareas creando las estructuras que harán de base para avanzar en la construcción de la página durante el sprint siguiente, el equipo llegó a cumplir con los objetivos de manera satisfactoria, algunas tareas requieren revisión y puesta a punto pero se encuentran iniciadas y llegaron a estándares esperables para la cantidad y calidad de los contenidos brindados durante esta quincena para la realización de las mismas. Hubo muchísima capacitación extra, cada integrante pudo superar los desafíos propuestos por la actividad y el intercambio de conocimientos entre integrantes ha sido la clave para poder avanzar. 
 
 # Retrospective.
+![sprint 1](https://user-images.githubusercontent.com/106680176/196018095-5e230f18-1468-4f38-8dd5-f62bcb612c9f.png)
+
