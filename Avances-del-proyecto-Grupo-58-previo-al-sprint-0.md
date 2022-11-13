@@ -3,7 +3,7 @@
 -Inicio del Sprint 0 y planificación breve contemplando ritmos de trabajo personales. 
 
 15/09 al 17/09
--Intercambios breves y distendidos en el grupo de WP.
+-Intercambios breves y distendidos en el grupo de WP.   
 
 14/9 
 -Registro del grupo, repositorio e ideas seleccionadas. 
