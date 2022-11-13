@@ -188,13 +188,14 @@ Debemos mejorar la gestión del tiempo por parte de quienes aún están en el eq
 # 05/11
 
 ### ¿Qué hicimos?
-Actualización del drive grupal con tutorial de uso del programa colabortivo. 
+Actualización del drive grupal con tutorial de uso del programa colaborativo StarUML. 
 División de tareas pendientes.
 Consulta referida a la participación.
 Acompañamiento de diversas maneras en el manejo de la herramienta elegida para documentar. 
 
 ### ¿Qué haremos?
 Continuar la documentación de los casos de uso y diagramas pendientes.
+Capacitarnos en el uso del StarUml.
 
 ### ¿Qué problemáticas surgieron?
 Hay parte del equipo que no responde. 
@@ -202,7 +203,7 @@ Hay parte del equipo que no responde.
 # 06/11
 
 ### ¿Qué hicimos?
-Los casos de uso fueron repartidos, quedarona así: 
+Los casos de uso fueron repartidos, quedaron así: 
 1 -Gestionar publicidades Patri S
 2-Crear publicidad. Patri S
 3-Modificar publicidad. Patri S
@@ -249,6 +250,7 @@ Algunas dudas referidas al alcance de los casos que uso.
 Continuar con la documentación. 
 Resolver dudas y concretar las tareas antes del miércoles 9. 
 Intentar localizar al tutor. 
+Localizar a los integrantes que no responden.
 Conversar la compra del dominio. 
 Actualización del repositorio.
 
@@ -256,24 +258,34 @@ Actualización del repositorio.
 Compra de dominio. 
 
 ### ¿Qué problemáticas surgieron?
-Ninguna. 
+Los integrantes que "no responden" aparecen de manera intermitente y eso genera conflictos para repartir las tareas. 
 
 # 08/11
 
 ### ¿Qué hicimos?
-
+Localizamos al tutor.
+Resolvimos situaciones administrativas referidas a la compra de domimio. 
 
 ### ¿Qué haremos?
+Vincularnos con el tutor para tener devolución del proyecto.
+Hacer efectiva la compra de dominio.
 
 ### ¿Qué problemáticas surgieron?
 
 # 09/11
 
 ### ¿Qué hicimos?
+Avances en los casos de uso. 
+Avances en los diagramas de secuencia. 
+Avances en el HTML.
 
 ### ¿Qué haremos?
+Continuar el desarrollo de los casos de uso y diagramas. 
+Videollamada meet con el equipo.
+Revisión y repaso de pendientes.
 
 ### ¿Qué problemáticas surgieron?
+
 
 # 10/11
 
