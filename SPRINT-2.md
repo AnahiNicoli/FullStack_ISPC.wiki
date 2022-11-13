@@ -72,15 +72,6 @@ Convocatoria a reunión sincrónica.
 ### ¿Qué problemáticas surgieron?
 Los tiempos no nos coinciden.
 
-# 24/10
-
-### ¿Qué hicimos?
-
-### ¿Qué haremos?
-
-### ¿Qué problemáticas surgieron?
-
-
 # 25/10
 
 ### ¿Qué hicimos?
@@ -286,20 +277,33 @@ Revisión y repaso de pendientes.
 
 ### ¿Qué problemáticas surgieron?
 
-
 # 10/11
 
 ### ¿Qué hicimos?
+Asignación de nuevas issues.
+Localización del equipo ausente. 
+Organización del crud.
 
 ### ¿Qué haremos?
+Convocar a videollamada nuevamente. 
+Guionar el video de presentación.
+Recopilar las actividades realizadas de manera individual. 
+Revisión de las actividades. 
+
 
 ### ¿Qué problemáticas surgieron?
 
 # 11/11
 
 ### ¿Qué hicimos?
+Reunión meet, recopilación de actividades 
+Reunión meet con el tutor.
+Avances con la documentación de los casos de uso. 
+
 
 ### ¿Qué haremos?
+Reunión meet con el equipo.
+
 
 ### ¿Qué problemáticas surgieron?
 
