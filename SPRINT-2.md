@@ -256,6 +256,7 @@ Los integrantes que "no responden" aparecen de manera intermitente y eso genera 
 ### ¿Qué hicimos?
 Localizamos al tutor.
 Resolvimos situaciones administrativas referidas a la compra de domimio. 
+Pruebas en github Pages. 
 
 ### ¿Qué haremos?
 Vincularnos con el tutor para tener devolución del proyecto.
@@ -299,29 +300,57 @@ Revisión de las actividades.
 Reunión meet, recopilación de actividades 
 Reunión meet con el tutor.
 Avances con la documentación de los casos de uso. 
-
+Avances con los archivos HTML.
+Inicio del crud.
 
 ### ¿Qué haremos?
 Reunión meet con el equipo.
-
+Continuar con el crud sobre "productos", los HTML, "ordenar" repositorio. 
+Reunión meet. 
+Solicitar los avances en el desarrollo de las tareas delegadas. 
 
 ### ¿Qué problemáticas surgieron?
+El equipo queda conformado por 5 personas activas y 5 pasivas, las tareas deben reorganizarse para llegar con el tiempo y los pendientes.
 
 # 12/11
 
 ### ¿Qué hicimos?
+Reunión meet con el equipo.
+Documentación, ajustes en los HTML. 
+Puesta en común, preparación para la grabación del video.
 
 ### ¿Qué haremos?
+Últimos detalles del proyecto, documentación, grabación del video.
 
 ### ¿Qué problemáticas surgieron?
+Hay demasiadas tareas pendientes, el equipo se redujo a la mitad y queda poco tiempo.
 
 # 13/11
 
 ### ¿Qué hicimos?
+Documentar y ajustar detalles. 
+Finalizar y revisar las tareas pendientes:
+-Crud.
+-B de datos.
+-Html.
+-CSS.
+-JS.
+-Casos de uso.
+-Diagramas. 
+-Der.
+-Mer.
+-Actividades de SGC vinculadas al proyecto.
+-Links. 
+-Script BDD. 
+-Consultas. 
+-Documentación.
+-Actualizacción del IEEE830.
 
 ### ¿Qué haremos?
+Filmación y edición del video. 
 
 ### ¿Qué problemáticas surgieron?
+Algunas actividades estarán en proceso aún al cierre. 
 
 # 14/11
 
