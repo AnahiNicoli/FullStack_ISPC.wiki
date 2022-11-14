@@ -361,7 +361,5 @@ Algunas actividades estarán en proceso aún al cierre.
 ### ¿Qué problemáticas surgieron?
 
 
-# Review.
-
-
-# Retrospective.
+# CIERRE.
+En video: https://drive.google.com/file/d/1f8d-agRAJ7vxKo9SHlTcpn-tgpPc3jGu/view?usp=sharing
