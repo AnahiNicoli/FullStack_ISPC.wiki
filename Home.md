@@ -17,10 +17,11 @@ https://anahinicoli.github.io/TRAVELEASY/
 
 ----------
 
-**# HTML con Detalles/diagrama de casos de usos- diagramas de clases - mapa de sitio, con StarUML:**
+# ** HTML con Detalles/diagrama de casos de usos- diagramas de clases - mapa de sitio, con StarUML:**
 https://vstecnic.github.io/TravelEasy-StarUml-/
 
 ----------
-**#  Link al sitio de nuestro Wordpress Grupal:**
+# **  Link al sitio de nuestro Wordpress Grupal:**
+
 http://c2430911.ferozo.com/presentacion/
 
