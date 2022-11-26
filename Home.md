@@ -9,7 +9,7 @@ https://drive.google.com/file/d/1f8d-agRAJ7vxKo9SHlTcpn-tgpPc3jGu/view?usp=shari
 
 
 # **Navegación en Pages:** 
-https://anahinicoli.github.io/TRAVELEASY/ 
+https://patricialesolis.github.io/Travel-Easy/
 
 (advertencia: sitio en construcción, htmal,links funcionales, css, js y bootstrap pero algunas de estas cosas se desarman al subir a "pages") 
 
