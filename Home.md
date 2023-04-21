@@ -1,7 +1,6 @@
 ## Documentación de los sprints 2023.
 
-# ¡Hola! A la derecha vas a encontrar el registro dividido por sprints.
-Aquí dejamos un link al documento donde estamos realizando la organización previa. 
+# ¡Hola! A la derecha vas a encontrar el registro dividido por sprints, aquí abajo las descripciones anexas.
 
 Realizamos el análisis minucioso de nuestro proyecto y lo compartimos con Pablo y Darío los integrantes que se sumaron al staff. 
 Desde el año pasado el equipo estuvo trabajando sobre un proyecto en el que ya teníamos identificados y en desarrollo algunos de los casos de uso que serían parte del e-commerce, nos enfocamos de manera parcial en los casos de uso más importantes para esta etapa y en ese momento fuimos trabajando tanto en el front como en el back, ahora retomando las tareas pudimos ampliar y enfocar las historias de usuario específicas para el trabajo y anexamos en el documento las resultantes además de traer las que se encontraban encaminadas anteriormente. 
