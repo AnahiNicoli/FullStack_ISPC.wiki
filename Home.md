@@ -1,8 +1,16 @@
-## Documentación de los sprints
+## Documentación de los sprints 2023.
+
+# ¡Hola! A la derecha vas a encontrar el registro dividido por sprints.
+Aquí dejamos un link al documento donde estamos realizando la organización previa. 
+
+https://docs.google.com/spreadsheets/d/1RIHXHcyq34VsOOdiHAH8mCcHbMor8P7oOZDSNoO4s5o/edit#gid=243469282
+
+
+## Documentación de los sprints 2022
 
 # ¡Hola! A la derecha vas a encontrar el registro dividido por sprints, aquí dejo el link al video :D  Saludos!
 
-                                       
+                                    
 
 # **Video:** 
 https://drive.google.com/file/d/1f8d-agRAJ7vxKo9SHlTcpn-tgpPc3jGu/view?usp=sharing 
