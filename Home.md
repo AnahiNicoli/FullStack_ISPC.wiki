@@ -3,6 +3,10 @@
 # ¡Hola! A la derecha vas a encontrar el registro dividido por sprints.
 Aquí dejamos un link al documento donde estamos realizando la organización previa. 
 
+Analizando nuestro proyecto podemos decir que desde el año pasado ya teníamos identificados algunos de los casos de uso que serían parte del e-commerce, se desarrollo parcialmente los casos de uso más importantes para esta etapa y fuimos trabajando tanto en el front como en el back. 
+Por ejemplo el caso de uso 1, 2, 3 y 4. (Gestión de publicidades, crear, modificar, eliminar) el 9, 10, 11 y 12 destinados a crear, modificar y eliminar productos número 13, que son acciones del administrador (consultar, verificar, etc), el carrito de compras quedó en proceso a completar. 
+Los diagramas se encuentran completos, el diseño de la base de datos también, se realizó la validación de formularios y la estructura web semántica cumple con con la semántica adecuada y es responsive. Se encuentra permanente en PROCESO de actualización en busca de mejoras y contiene todos los links y secciones funcionales. 
+
 https://docs.google.com/spreadsheets/d/1RIHXHcyq34VsOOdiHAH8mCcHbMor8P7oOZDSNoO4s5o/edit#gid=243469282
 
 
