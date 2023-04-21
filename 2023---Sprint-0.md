@@ -48,8 +48,18 @@ Problema de herramienta de trabajo de 2 miembros del equipo. Se pudo resolver y 
  
 ## 19 y 20/4  Puesta en punto de documentación:
 ### Qué hicimos?
+-Charla grupal sobre nociones de requerimientos de entrega.
+-Llenar y controlar el documento a entregar "Planilla Propuestas de Proyecto - Evidencia 2".
+-Crear las ramas del repositorio de GitHub.
+-Repasar y revalorizar las historias de usuario pendientes del 2022 relacionadas con eCommerce.
+-Crear historias de usuario nuevas.
+-Dividir las tareas pendientes en sub grupos para finalizar la entrega y se llevaron a cabo.
+
 ### Qué haremos?
+-Revisar que todo este listo para la entrega.
+
 ### Problemáticas?
+Surgieron algunas dudas sobre las consignas a realizar.
 
 ## 21/4 Entrega de documentación y cierre de Sprint 0
 ### Qué hicimos?
