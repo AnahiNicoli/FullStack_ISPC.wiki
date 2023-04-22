@@ -34,5 +34,5 @@ https://vstecnic.github.io/TravelEasy-StarUml-/
 ----------
 # **  Link al sitio de nuestro Wordpress Grupal:**
 
-http://c2430911.ferozo.com/presentacion/
+http://area58it.com.ar/
 
