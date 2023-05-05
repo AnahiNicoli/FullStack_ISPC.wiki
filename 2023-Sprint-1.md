@@ -1,5 +1,5 @@
-#22/4 
-###Qué hicimos?
+### 22/4 
+# Qué hicimos?
 Designación de nuevo SM
 Lectura de lineamientos del sprint 1.
 
