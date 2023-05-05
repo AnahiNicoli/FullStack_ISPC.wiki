@@ -1,24 +1,24 @@
-### 22/4 
-# Qué hicimos?
+# 22/4 
+### Qué hicimos?
 Designación de nuevo SM
 Lectura de lineamientos del sprint 1.
 
-###Qué haremos?
+### Qué haremos?
 Revisión de la B de D, normalizaciones
 Creación del proyecto en Angular (Damián) con sus componentes principales.
 Inicia la instalación de las herramientas de trabajo.
 
-###Problemáticas?
+### Problemáticas?
 Conflictos con las instalaciones. 
 
-#23/4 
-###Qué hicimos?
+# 23/4 
+### Qué hicimos?
 Instalaciones. Lectura del material.
 
-###Qué haremos?
+### Qué haremos?
 Continuar con las lecturas e instalaciones. 
 
-###Problemáticas?
+### Problemáticas?
 Problemas y conflictos de instalación.
 
 ###24/4 
