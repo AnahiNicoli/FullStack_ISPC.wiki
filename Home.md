@@ -1,7 +1,7 @@
 ## Documentación de los sprints 2023.
 
-## Añadimos link al prototipo en baja resolución: 
-https://www.figma.com/proto/DWrx0yD7kfSeOtQh2L7gH0/EasyPrototipo?type=design&node-id=27-44&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=2%3A145
+### Añadimos link al prototipo en baja resolución: 
+https://www.figma.com/proto/DWrx0yD7kfSeOtQh2L7gH0/EasyPrototipo?type=design&node-id=2-145&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=2%3A145
 Navegable y aún en proceso. 
 
 # ¡Hola! A la derecha vas a encontrar el registro dividido por sprints, aquí abajo las descripciones anexas.
