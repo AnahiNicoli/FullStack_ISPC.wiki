@@ -1,4 +1,4 @@
-22/4
+7/5
 Qué hicimos?
 Designación de nuevo SM Lectura de lineamientos del sprint 1.
 
