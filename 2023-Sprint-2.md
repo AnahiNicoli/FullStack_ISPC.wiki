@@ -3,12 +3,12 @@ Qué hicimos?
 Designación de nuevo SM Lectura de lineamientos del sprint 1.
 
 Qué haremos?
-Revisión de la B de D, normalizaciones Creación del proyecto en Angular (Damián) con sus componentes principales. Inicia la instalación de las herramientas de trabajo.
+Revisión y reparto de tareas
 
 Problemáticas?
 Conflictos con las instalaciones.
 
-23/4
+8/5
 Qué hicimos?
 Instalaciones. Lectura del material.
 
@@ -18,42 +18,48 @@ Continuar con las lecturas e instalaciones.
 Problemáticas?
 Problemas y conflictos de instalación.
 
-24/4
+9/5
 Qué hicimos?
 Reunión en Discord.
 
 Qué haremos?
-Compartir tips de instalación.
+Asistirnos con las instalaciones.
+Participar en clase para recopilar información de Django y entorno.
 
 Problemáticas?
-Patricia I podría irse. Patricia S está sin internet hasta nuevo aviso. El ISPC no nos hace las tareas sencillas.
+Conflictos con el material de lectura. Resumen incompleto. La clase no cubrió las dudas. 
 
-25/4
+10/5
 Qué hicimos?
-Participar en clase para recopilar información de Angular.
+Participar en clase para recopilar información de Django y entorno.
 
 Qué haremos?
-Problemáticas?
+San google. 
 
-26/4
+Problemáticas?
+Todas. Desmotivación y muchas dudas. 
+
+11/5
 Qué hicimos?
-Patricia anuncia que se retira. Damián avanza con diabramas de secuencia de "gestionar Publicidad" y sus derivados. Armado de MVC en staruml.
+Damián: "terminé de acomodar todos los trazos finos de los casos de uso y acabo de eliminar los casos de uso de "gestionar Acción" así como crear, modificar y eliminar acción. Esos casos de uso los había agregado para que el administrador pueda obtener una estadística de las acciones realizadas por los clientes, pero a eso se lo puede agregar en la consulta de la base de datos
+Por lo que no hace falta un caso de uso en sí, sino quizás alguna que otra consulta a la base de datos
+Así que mañana me pongo a revisar y terminar con el bendito diagrama de clases porque necesitaba esto terminado"
 
 Qué haremos?
 Reunión en Discord.
 
 Problemáticas?
-Un miembro menos y más tareas para e equipo, baja la motivación grupal.
 
-27/4
+12/5
 Qué hicimos?
-Avances en diagramas de clases.
+
 
 Qué haremos?
 Ajustes en prototipo para corregir el front.
 
 Problemáticas?
-28/4
+
+13/5
 Qué hicimos?
 Convocar reunión en Discord.
 
@@ -61,15 +67,19 @@ Qué haremos?
 Revisión del estado general del proyecto. Lista actualizada de tareas.
 
 Problemáticas?
-29/4
+
+14/5
 Qué hicimos?
-Ajustes en el carrito, reunión en discord. Creación de componentes nuevos. Pull request (merged commit fb9a1ct por si existen problemas posteriores)
+Creación del proyecto en Django, Damián nos orienta un poco con los comandos. 
+
 
 Qué haremos?
-Acompañar las instalaciones fallidas, aún faltan actualizar algunos equipos. Maquetación del proyecto en Figma.
+Acompañar las instalaciones fallidas, aún faltan actualizar algunos equipos. 
+Avances en la maquetación del proyecto en Figma. Trasladar avances al front. 
 
 Problemáticas?
-30/4
+
+15/5
 Qué hicimos?
 Maquetación del proyecto en figma con ajustes 2023.
 
@@ -79,43 +89,53 @@ Resolver problemas de instalación
 Problemáticas?
 De instalación.
 
-01/5
+16/5
 Qué hicimos?
-Saludos cordiales. Sin actividad hasta el 2/5.
+Reunión en discord para despejar dudas y evaluar estado general del proyecto. 
 
 Qué haremos?
+Reparto de tareas previo al cierre del sprint. 
+
 Problemáticas?
-02/5
+Muchas. 3 miembros a media máquina, los otros 3 a 1/4 de funcionamiento. 
+
+17/5
 Qué hicimos?
-Asistencia a clases. Reunión en Discord. División de tareas.
+Avances en el front.
+Avances en Django. 
 
 Qué haremos?
-Trasladar maquetación al front. Juan: home. Pablo: Empresa y preguntas frec. Daro: Perfil. Ani: Carrito Patri: Nav 1, 2 y 3.
+Trabajar en Django.
 
 Problemáticas?
-Aún faltan istalaciones.
+Aún faltan instalaciones para tener el equipo al 100%.
 
-03/5
+18/5
 Qué hicimos?
-Inicia la migración de Figma al Angular
 
 Qué haremos?
-Completar el maquetado en Angular. Acompañar el proceso de trabajo de los compas que aún no están del todo entrenados con Angular.
+Completar el maquetado en Angular. 
+Acompañar el proceso de trabajo de los compas que aún no están del todo entrenados con Angular.
+Avances en Django
 
 Problemáticas?
-Problemas de compatibilidad e instalación, dudas generales de manejo de Angular.
+Problemas de compatibilidad e instalación.
 
-04/5
+19/5
 Qué hicimos?
-Maquetación, migración. Home avanzado.
 
 Qué haremos?
-Completar el sprint con los faltantes
 
 Problemáticas?
-El equipo está estresado, hay pausas por enfermedad.
 
-05/5
+20/5
 Qué hicimos?
+
 Qué haremos?
+
 Problemáticas?
+
+21/5
+CIERRE DE SPRINT
+Completar la wikki. Subir el material que faltante hasta donde esté. 
+Sprint Review. 
