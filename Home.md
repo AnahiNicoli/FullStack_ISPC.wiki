@@ -1,7 +1,12 @@
 ## Documentación de los sprints 2023.
 
+### Añadimos link al prototipo en alta resolución: 
+https://www.figma.com/file/VLFdzRlNJ60YrmisAVLeav/EasyPrototipo-Color?type=design&node-id=0%3A1&t=1i7cbrwL0hQkzCHV-1
+Navegable y aún en proceso. 
+
+
 ### Añadimos link al prototipo en baja resolución: 
-https://www.figma.com/proto/DWrx0yD7kfSeOtQh2L7gH0/EasyPrototipo?type=design&node-id=2-145&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=2%3A145
+https://www.figma.com/file/DWrx0yD7kfSeOtQh2L7gH0/EasyPrototipo?type=design&node-id=0%3A1&t=jHQ8cVeRd0LQomaT-1
 Navegable y aún en proceso. 
 
 # ¡Hola! A la derecha vas a encontrar el registro dividido por sprints, aquí abajo las descripciones anexas.
