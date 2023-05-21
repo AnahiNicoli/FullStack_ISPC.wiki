@@ -1,11 +1,11 @@
-7/5
-Qué hicimos?
+## 7/5
+### Qué hicimos?
 Designación de nuevo SM Lectura de lineamientos del sprint 1.
 
-Qué haremos?
+### Qué haremos?
 Revisión y reparto de tareas
 
-Problemáticas?
+### Problemáticas?
 Conflictos con las instalaciones.
 
 8/5
