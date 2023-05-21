@@ -136,5 +136,5 @@ Problemas de compatibilidad e instalación.
 
 ## 21/5
 CIERRE DE SPRINT
-Completar la wikki. Subir el material que faltante hasta donde esté. 
+Completar la wiki. Subir el material que faltante hasta donde esté. 
 Sprint Review. 
