@@ -1,140 +1,141 @@
-## 7/5
+## 22/5
 ### Qué hicimos?
-Designación de nuevo SM Lectura de lineamientos del sprint 1.
+Damián: asesoramiento y grabación de diagrama de clases. 
 
 ### Qué haremos?
-Revisión y reparto de tareas
+
 
 ### Problemáticas?
-Conflictos con las instalaciones.
 
-## 8/5
+
+## 23/5
 ### Qué hicimos?
-Instalaciones. Lectura del material.
+
 
 ### Qué haremos?
-Continuar con las lecturas e instalaciones.
+
 
 ### Problemáticas?
-Problemas y conflictos de instalación.
 
-## 9/5
+
+## 24/5
 Qué hicimos?
-Reunión en Discord.
+Damián: grabación de video nº7 (duagrama de clase)
+Anahí: formateo de PC, inconvenientes técnicos.
+
 
 ### Qué haremos?
-Asistirnos con las instalaciones.
-Participar en clase para recopilar información de Django y entorno.
+Recomponer todo el proyecto. 
+Damián: finalizar el diagrama de clases. 
+Anahí: Convocatoria a organizar el front para finalizar ese tramo en modo MVP. 
 
 ### Problemáticas?
-Conflictos con el material de lectura. Resumen incompleto. La clase no cubrió las dudas. 
 
-## 10/5
+
+## 25/5
 ### Qué hicimos?
-Participar en clase para recopilar información de Django y entorno.
+Anahí: Reinstalación óptima de todos los ítems que necesita windows para funcionar, revisión del material del aula.
+
 
 ### Qué haremos?
-San google. 
+
 
 ### Problemáticas?
-Todas. Desmotivación y muchas dudas. 
 
-## 11/5
+
+## 26/5
 ### Qué hicimos?
-Damián: "terminé de acomodar todos los trazos finos de los casos de uso y acabo de eliminar los casos de uso de "gestionar Acción" así como crear, modificar y eliminar acción. Esos casos de uso los había agregado para que el administrador pueda obtener una estadística de las acciones realizadas por los clientes, pero a eso se lo puede agregar en la consulta de la base de datos
-Por lo que no hace falta un caso de uso en sí, sino quizás alguna que otra consulta a la base de datos
-Así que mañana me pongo a revisar y terminar con el bendito diagrama de clases porque necesitaba esto terminado"
+Anahí: Recordatorio/aviso: hay que hacer video. Convocatoria a reunión en discord. Revisión de videos de Damián. 
 
 ### Qué haremos?
-Reunión en Discord.
+Revisar los requerimientos, repartir tareas y acompañar procesos. 
 
 ### Problemáticas?
+Conflictos de uso, instalación, material, integrantes... 
 
-## 12/5
+## 27/5
 ### Qué hicimos?
+Reunión en discord. Juan, Patricia y Anahí. 
+Anahí: https://www.youtube.com/watch?v=dj2rpDxpcjI
 
 ### Qué haremos?
-Ajustes en prototipo para corregir el front.
+Pulir el front y buscar tutoriales para completar el sprint. 
 
 ### Problemáticas?
+Confusión y desmotivación. 
 
-## 13/5
+## 28/5
 ### Qué hicimos?
-Convocar reunión en Discord.
+Damián completa los diagramas de clase. 
+Anahí: Reunión con Darío. Motivación para Pablo, consultas con chat GPT. 
+
 
 ### Qué haremos?
-Revisión del estado general del proyecto. Lista actualizada de tareas.
+Convocar al equipo a retomar. 
+Trabajar en base al MVP con una navegación básica del proyecto. 
 
 ### Problemáticas?
+Hay confusión y frustración, es necesario acompañarse en los procesos. 
 
-## 14/5
+## 29/5
 ### Qué hicimos?
-Creación del proyecto en Django, Damián nos orienta un poco con los comandos. 
-
+Mini reunión Juan-Anahí. Estado de situación. 
 
 ### Qué haremos?
-Acompañar las instalaciones fallidas, aún faltan actualizar algunos equipos. 
-Avances en la maquetación del proyecto en Figma. Trasladar avances al front. 
+Recolectar links y material que nos ayude a continuar. 
 
 ### Problemáticas?
 
-## 15/5
+## 30/5
 ### Qué hicimos?
-Maquetación del proyecto en figma con ajustes 2023.
+Anahí: Asistencia a clase. Convocatoria a reunión urgente. Asistencia en diseño y archivos. Reorganización de archivos Angular. 
+Juan: ajustes y avances en el front. 
 
 ### Qué haremos?
-Resolver problemas de instalación
+Investigar cómo avanzar.
 
 ### Problemáticas?
-De instalación.
+No logramos el routing. 
 
-## 16/5
+
+## 31/5
 ### Qué hicimos?
-Reunión en discord para despejar dudas y evaluar estado general del proyecto. 
+Anahí: Recolectar links y material que nos ayude a continuar. 
+Juan: Avances en API https://www.youtube.com/watch?v=K6XsI0svtwE
+Con ese video:
+https://drive.google.com/file/d/1GeXH4VLM-KRkucKqyIRcMIfij3gYJx0E/view?usp=drive_link
+
 
 ### Qué haremos?
-Reparto de tareas previo al cierre del sprint. 
+
 
 ### Problemáticas?
-Muchas. 3 miembros a media máquina, los otros 3 a 1/4 de funcionamiento. 
 
-## 17/5
-### Qué hicimos?
-Avances en el front.
-Avances en Django. 
 
-### Qué haremos?
-Trabajar en Django.
-
-### Problemáticas?
-Aún faltan instalaciones para tener el equipo al 100%.
-
-## 18/5
-### Qué hicimos?
-
-### Qué haremos?
-Completar el maquetado en Angular. 
-Acompañar el proceso de trabajo de los compas que aún no están del todo entrenados con Angular.
-Avances en Django
-
-### Problemáticas?
-Problemas de compatibilidad e instalación.
-
-## 19/5
+## 01/6
 ### Qué hicimos?
 
 ### Qué haremos?
 
+
 ### Problemáticas?
 
-## 20/5
+
+## 02/6
 ### Qué hicimos?
 
 ### Qué haremos?
 
 ### Problemáticas?
 
-## 21/5
+## 03/6
+### Qué hicimos?
+
+### Qué haremos?
+
+### Problemáticas?
+
+## 04/6
 CIERRE DE SPRINT
 Completar la wiki. Subir el material que faltante hasta donde esté. 
 Sprint Review. 
