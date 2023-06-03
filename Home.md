@@ -3,11 +3,12 @@
 ### Añadimos link al prototipo en alta resolución: 
 https://www.figma.com/file/VLFdzRlNJ60YrmisAVLeav/EasyPrototipo-Color?type=design&node-id=0%3A1&t=1i7cbrwL0hQkzCHV-1
 Navegable y aún en proceso. 
-
+*Debido a restricciones de tiempo e integrantes se está trabajando un MVP que podría diferir del modelo en Figma. 
 
 ### Añadimos link al prototipo en baja resolución: 
 https://www.figma.com/file/DWrx0yD7kfSeOtQh2L7gH0/EasyPrototipo?type=design&node-id=0%3A1&t=jHQ8cVeRd0LQomaT-1
 Navegable y aún en proceso. 
+*Debido a restricciones de tiempo e integrantes se está trabajando un MVP que podría diferir del modelo en Figma. 
 
 # ¡Hola! A la derecha vas a encontrar el registro dividido por sprints, aquí abajo las descripciones anexas.
 
