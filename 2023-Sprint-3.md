@@ -3,26 +3,25 @@
 Damián: asesoramiento y grabación de diagrama de clases. 
 
 ### Qué haremos?
-
+Dividir tareas. Localizar tutoriales y leer el material del aula.
 
 ### Problemáticas?
-
+las consignas no están claras, nos encontramos con menos integrantes en el equipo. 
 
 ## 23/5
 ### Qué hicimos?
-
+Dividir tareas. Localizar tutoriales y leer el material del aula.
 
 ### Qué haremos?
-
+Continuar capacitándonos. 
 
 ### Problemáticas?
 
-
 ## 24/5
 Qué hicimos?
-Damián: grabación de video nº7 (duagrama de clase)
+Damián: grabación de video nº7 (diagrama de clase)
 Anahí: formateo de PC, inconvenientes técnicos.
-
+Avances en prototipo figma.
 
 ### Qué haremos?
 Recomponer todo el proyecto. 
@@ -30,22 +29,19 @@ Damián: finalizar el diagrama de clases.
 Anahí: Convocatoria a organizar el front para finalizar ese tramo en modo MVP. 
 
 ### Problemáticas?
-
+Baja motivación del equipo.
 
 ## 25/5
 ### Qué hicimos?
-Anahí: Reinstalación óptima de todos los ítems que necesita windows para funcionar, revisión del material del aula.
-
+Anahí: Reinstalación óptima de todos los ítems que necesita windows para funcionar, revisión del material del aula, ajustes en Figma. Diagramación del MVP
 
 ### Qué haremos?
 
-
 ### Problemáticas?
-
 
 ## 26/5
 ### Qué hicimos?
-Anahí: Recordatorio/aviso: hay que hacer video. Convocatoria a reunión en discord. Revisión de videos de Damián. 
+Anahí: Recordatorio/aviso: hay que hacer video. Convocatoria a reunión en discord. Revisión de videos de Damián, notas a tener en cuenta (de dejan en el chat discord). 
 
 ### Qué haremos?
 Revisar los requerimientos, repartir tareas y acompañar procesos. 
@@ -123,13 +119,19 @@ https://drive.google.com/file/d/1GeXH4VLM-KRkucKqyIRcMIfij3gYJx0E/view?usp=drive
 
 ## 02/6
 ### Qué hicimos?
+Reunión espontánea Juan, Darío, Anahí, revisión de videos de la profe Ivana, pruebas experimentales.
+Darío: merge del componente perfil con sus subsecciones, estaba en la rama desde el sprint 1 pero tenía inconvenientes de funcionamiento. 
+Anahí: agregado de componentes login y registro. 
 
 ### Qué haremos?
+Eliminar ramas que no sirven, acomodar el repositorio. Ajustes en el IEEE830. 
 
 ### Problemáticas?
+Complicaciones al ejecutar código. Muchos retrocesos debidos a la falta de experiencia. 
 
 ## 03/6
 ### Qué hicimos?
+Anahí: Merge de la rama que trabaja el login y el registro. Ajustes Django, actualización de repositorio. 
 
 ### Qué haremos?
 
