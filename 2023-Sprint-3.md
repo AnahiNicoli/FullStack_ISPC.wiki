@@ -81,6 +81,7 @@ Mini reunión Juan-Anahí. Estado de situación.
 Recolectar links y material que nos ayude a continuar. 
 
 ### Problemáticas?
+Juan: Diferencia de horarios de trabajo y reunión entre los miembros de grupo.
 
 ## 30/5
 ### Qué hicimos?
@@ -122,22 +123,35 @@ https://drive.google.com/file/d/1GeXH4VLM-KRkucKqyIRcMIfij3gYJx0E/view?usp=drive
 Reunión espontánea Juan, Darío, Anahí, revisión de videos de la profe Ivana, pruebas experimentales.
 Darío: merge del componente perfil con sus subsecciones, estaba en la rama desde el sprint 1 pero tenía inconvenientes de funcionamiento. 
 Anahí: agregado de componentes login y registro. 
+Juan G. Soto: Análisis de funcionamiento de routing entre los componentes de Angular. No está funcionando, mostrándose en un lugar diferente al que se necesita y sin quitar los componentes que no son necesarios a la vista.
 
 ### Qué haremos?
 Eliminar ramas que no sirven, acomodar el repositorio. Ajustes en el IEEE830. 
 
 ### Problemáticas?
 Complicaciones al ejecutar código. Muchos retrocesos debidos a la falta de experiencia. 
+Juan G. Soto: Falta de práctica en Angular y funcionalidsd de routing.
 
 ## 03/6
 ### Qué hicimos?
 Anahí: Merge de la rama que trabaja el login y el registro. Ajustes Django, actualización de repositorio. 
-
+Juan G. Soto: Resolución del Routing entre los distintos componentes de Angular, se pudo avanzar con la correcta visualización del Index/inicio, y la carga correcta de los demás componentes.
 ### Qué haremos?
+Juan G. Soto: continuar con el ajuste de detalles de los demás módulos de Angular.
 
 ### Problemáticas?
+Juan G. Soto: falta de tiempo para poder afrontar la cantidad de tareas entre los pocos miembros que quedamos en el grupo.
 
 ## 04/6
 CIERRE DE SPRINT
 Completar la wiki. Subir el material que faltante hasta donde esté. 
 Sprint Review. 
+### Qué hicimos?
+Juan G. Soto: Se completaron algunos detalles de Angular en la webpage en los componentes de menú e inicio que se había realizado anteriormente, pero no se habían commiteado aún.
+Por otro lado se hizo una retrospectiva grupal con los participantes Darío, Patricia y Ana y se realizó video de presentación del trabajo realizado.
+
+### Qué haremos?
+Juan: Completar los componentes faltantes de Empresa y Producto, y trabajar en el intercambio de información entre el front y back.
+
+### Problemáticas?
+Juan: El constante cambio de tareas por contar con menos miembros en el grupo, ya sea por abandono o problemas personales, repercutió en adaptarme a cubrir otras áreas que no tenía prevista y tratar de mantener el mínimo funcionamiento posible de la aplicación.
