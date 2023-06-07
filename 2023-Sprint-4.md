@@ -11,11 +11,10 @@ Somos pocas personas y acarreamos demasiadas tareas pendientes.
 
 ## 6/6
 ### Qué hicimos?
-Anahí: Enlistar desde el sprint 0 todo lo que haya quedado pendiente. 
+Anahí: Enlistar desde el sprint 0 todo lo que haya quedado pendiente.
 
 ### Qué haremos?
 Anahí: dividir tareas, localizar herramientas para llevar a cabo todo lo que aún no sabemos resolver y preparar un plan de acción. 
-
 
 ### Problemáticas?
 
