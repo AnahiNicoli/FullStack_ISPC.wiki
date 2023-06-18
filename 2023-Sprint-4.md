@@ -100,7 +100,7 @@ Tiempo.
 Revisar videos de clase, localizar pendientes. 
 
 ### Qué haremos?
-Actualizaciones del DRIVE, oruebas y avances django/endpoints, etc.
+Actualizaciones del DRIVE, pruebas y avances django/endpoints, etc.
 
 ### Problemáticas?
 
