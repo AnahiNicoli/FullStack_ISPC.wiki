@@ -16,25 +16,25 @@ Patricia: Leer la documentación dejada en el aula virtual del ISPC
 
 ### Qué haremos?
 Anahí: dividir tareas, localizar herramientas para llevar a cabo todo lo que aún no sabemos resolver y preparar un plan de acción. 
-Patricia: la documentación es insuficiente, ver videos tutoriales para lograr conectar la base de datos de Django con Angular
+Patricia: la documentación es insuficiente, ver videos tutoriales
 
 ### Problemáticas?
 Serios inconvenientes entre los periodos de capacitación y ejecución. 
 
 ## 7/6
 Qué hicimos?
-Patricia: Intentar migrar las tablas a la base de Datos
+Patricia: Pude realizar un proyecto local con Angular
 ### Qué haremos?
-Patricia: que desde el componentes se que conecten con la base
+Patricia: ver el proyecto que esta en repositorio
 ### Problemáticas?
-Patricia: no se conectan los componentes de los productos a la base de datos de Django
+Patricia: no puedo ver e proyecto de EasyTravel, trabajo desde mi proyecto local, sin poder ver que realizaron mis compañeros
 ## 8/6
 ### Qué hicimos?
-Patricia: leer nuevamente los archivos y ver las clases de otras comisiones para salvar los errores
+Patricia: leer nuevamente los archivos y ver las clases de otras comisiones para saber porque no puedo ver el proyecto clonado
 ### Qué haremos?
-Patricia: esperar a la clase de la comisión 2 para consultar porque si sigo el ejemplo que dejaron da errores 
+Patricia: esperar a la clase de la comisión 2 para consultar porque tengo estos problemas
 ### Problemáticas?
-Patricia: no se puede migrar las tablas a Django
+Patricia: sigo sin poder ver el proyecto clonado
 ## 9/6
 ### Qué hicimos?
 Reagrupación del equipo en nuevo espacio de trabajo más reducido. 
@@ -85,20 +85,21 @@ Reunión en Discord Ani-Juan, se acuerda quitar combos y niveles.
 
 ### Qué haremos?
 Ani cierra el sector Login, Patri ajusta el front, Juan ajusta lo de Django. Lo que no está que tenga imagen de referencia.-
-
+Patricia: Funcionalidad de la pagina en Angular.
 ### Problemáticas?
 Tiempo. 
 
 ## 14/6
 ### Qué hicimos?
-Ani: Recolección y resúmenes, ajustes en la documentación. 
+Ani: Recolección y resúmenes, ajustes en la documentación.
+Patricia: ya vi todos los videos de las otras comisiones
 
 ### Qué haremos?
 Ani cierra el sector Login, Patri ajusta el front, Juan ajusta lo de Django. Lo que no está que tenga imagen de referencia.-
-
+Patricia: Intentar migrar las tablas a la base de Datos
 ### Problemáticas?
 Tiempo. 
-
+Patricia: en setting.py da error al conectar a Django
 ## 15/6
 ### Qué hicimos?
 Revisar videos de clase, localizar pendientes. 
@@ -114,9 +115,10 @@ Resolver problemas emergentes porque a Django le encanta tirar problemas.
 
 ### Qué haremos?
 Ani: Eliminar ramas que no sirven. Acomodar repositorio. Continuar con los pasos que muestran en clase. 
+Patricia: ver porque no puedo migar las tablas a Django
 
 ### Problemáticas?
-
+Patricia: creo un proyecto local con la base de datos, pero no me puedo conectar con el front en Angular
 ## 17/6
 ### Qué hicimos?
 últimos ajustes en front y back, el equipo seguirá trabajando hasta el martes por consejo del profe Charleti, El sprint cierra el martes. 
@@ -128,7 +130,8 @@ Chequear los últimos ajustes y comitear en el repo con sus respectivos merges a
 Llegamos a la recta final con menos de la mitad del equipo y con un proyecto que, si bien cumple con requisitos, llegó hasta el mejor estado posible en las condiciones que venimos. 
 
 ## 18/6
-Ani: actualizo la wiki, ajustes finales, los últimos comits actualizan clases, métodos y servicios para poner en funcionamientos la api y las operaciones de los productos en el carrito. Quedan los vínculos necesarios para vincular la DB que corresponde, actualmente el carrito NO carga los productos pero están declarados los métodos y las clases necesarias para hacerlo.Hay código desactivado, para permitir la navegación. 
+Ani: actualizo la wiki, ajustes finales, los últimos comits actualizan clases, métodos y servicios para poner en funcionamientos la api y las operaciones de los productos en el carrito. Quedan los vínculos necesarios para vincular la DB que corresponde, actualmente el carrito NO carga los productos pero están declarados los métodos y las clases necesarias para hacerlo. Hay código desactivado, para permitir la navegación.
+Patricia: Dejo para seguir desarrollando la conexión de la base de datos con Django con Angular.
 
 
 CIERRE DE SPRINT
