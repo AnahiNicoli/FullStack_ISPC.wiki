@@ -12,27 +12,29 @@ Somos pocas personas y acarreamos demasiadas tareas pendientes.
 ## 6/6
 ### Qué hicimos?
 Anahí: Enlistar desde el sprint 0 todo lo que haya quedado pendiente.
+Patricia: Leer la documentación dejada en el aula virtual del ISPC 
 
 ### Qué haremos?
 Anahí: dividir tareas, localizar herramientas para llevar a cabo todo lo que aún no sabemos resolver y preparar un plan de acción. 
+Patricia: la documentación es insuficiente, ver videos tutoriales para lograr conectar la base de datos de Django con Angular
 
 ### Problemáticas?
 Serios inconvenientes entre los periodos de capacitación y ejecución. 
 
 ## 7/6
 Qué hicimos?
-
+Patricia: Intentar migrar las tablas a la base de Datos
 ### Qué haremos?
-
+Patricia: que desde el componentes se que conecten con la base
 ### Problemáticas?
-
+Patricia: no se conectan los componentes de los productos a la base de datos de Django
 ## 8/6
 ### Qué hicimos?
-
+Patricia: leer nuevamente los archivos y ver las clases de otras comisiones para salvar los errores
 ### Qué haremos?
-
+Patricia: esperar a la clase de la comisión 2 para consultar porque si sigo el ejemplo que dejaron da errores 
 ### Problemáticas?
-
+Patricia: no se puede migrar las tablas a Django
 ## 9/6
 ### Qué hicimos?
 Reagrupación del equipo en nuevo espacio de trabajo más reducido. 
@@ -51,13 +53,14 @@ Escalar proyecto, para menos, reducir al MVP mínimo entregable que pueda eviden
 ### Qué haremos?
 Juan con el Any desk va a guiar a Patricia en unos ítems que tiene pendientes. 
 Ani: finalizar validación de login. Reordenar el carrito (front estático aún).
-
+Patricia: Esperar resolver los permisos de mi computadora
 ### Problemáticas?
 Entropía. 
 
 ## 11/6
 ### Qué hicimos?
 Capacitar, capacitar capacitar al equipo. Juan le soluciona unos problemas a Patri de permisos. 
+Patricia: Juan me ayudo con los permisos, los programas solo se ejecutan desde el disco C
 
 ### Qué haremos?
 Leer el aula y ver las clases. 
@@ -67,7 +70,8 @@ Problemas técnicos por doquier.
 
 ## 12/6
 ### Qué hicimos?
-Ani: Solucionar errores. Reorganizar componentes.  
+Ani: Solucionar errores. Reorganizar componentes.
+Patricia: Agregar componentes esenciales y borrar los que no están conectados
 
 ### Qué haremos?
 Reunión Discord.
