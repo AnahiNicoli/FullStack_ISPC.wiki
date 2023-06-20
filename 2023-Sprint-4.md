@@ -124,7 +124,7 @@ Chequear los últimos ajustes y comitear en el repo con sus respectivos merges a
 Llegamos a la recta final con menos de la mitad del equipo y con un proyecto que, si bien cumple con requisitos, llegó hasta el mejor estado posible en las condiciones que venimos. 
 
 ## 18/6
-Ani: actualizar la wiki, últimos ajustes, 
+Ani: actualizo la wiki, ajustes finales, los últimos comits actualizan clases, métodos y servicios para poner en funcionamientos la api y las operaciones de los productos en el carrito. Quedan los vínculos necesarios para vincular la DB que corresponde, actualmente el carrito NO carga los productos pero están declarados los métodos y las clases necesarias para hacerlo.Hay código desactivado, para permitir la navegación. 
 
 
 CIERRE DE SPRINT
