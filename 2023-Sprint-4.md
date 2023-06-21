@@ -146,5 +146,7 @@ Dejo la rama creada sin mergear al main, para que quede evidencia del trabajo re
 
 CIERRE DE SPRINT
 
+Video: https://drive.google.com/file/d/1EDV91BXbHK8BREb0pPFdyvM4yHNBVLE3/view?usp=drive_link
+
 Sprint Review. 
 El proyecto llega a un estado de MVP cumpliendo determinados requisitos pero nuevamente sin lograr un estado óptimo. Consideramos que es un montón sostener la capacitación a la par de la ejecución siendo principiantes, nos juega en contra el factor tiempo en relación a la cantidad de personas disponibles para ejecutar las tareas, personalmente yo (Anahí) he tenido que sostener la documentación a la par de las demás tareas y eso es un consumo de tiempo y un "switch" de tareas que me lleva de un lenguaje a otro con su respectiva adaptación, apenas logramos comprender los contenidos y a la hora de aplicarlos el trayecto es lento debido a inconvenientes del sistema o incompatibilidades variadas. Tendemos a la entropía y salir de allí es difícil, no obstante hemos aprendido un montón y logramos adaptarnos al framework Angular, a Django y un montón de modalidades de trabajo que para nosotros como principiantes es nueva y ha requerido transitar momentos de mucha frustración pero otros muy satisfactorios. El desafío mayor fue cubrir los roles de compañerxs que dejaron el proyecto sin lograr avances significativos y provocando una innumerable lista de tareas pendientes de las cuáles tuvimos que ocuparnos a la par de la ejecución de nuestras propias actividades para que el proyecto se sostenga. Logramos un montón con lo poco que tenemos. 
