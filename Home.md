@@ -1,5 +1,9 @@
 ## Documentación de los sprints 2023.
 
+### Añadimos link al video de cierre de Sprint 4.
+https://drive.google.com/file/d/1EDV91BXbHK8BREb0pPFdyvM4yHNBVLE3/view?usp=drive_link
+
+
 ### Añadimos link al prototipo en alta resolución: 
 https://www.figma.com/file/VLFdzRlNJ60YrmisAVLeav/EasyPrototipo-Color?type=design&node-id=0%3A1&t=1i7cbrwL0hQkzCHV-1
 Navegable y aún en proceso. 
