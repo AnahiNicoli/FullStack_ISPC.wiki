@@ -13,6 +13,7 @@ Somos pocas personas y acarreamos demasiadas tareas pendientes.
 ### Qué hicimos?
 Anahí: Enlistar desde el sprint 0 todo lo que haya quedado pendiente.
 Patricia: Leer la documentación dejada en el aula virtual del ISPC 
+Juan: me ausenté por unos días por problemas de salud de familiar.
 
 ### Qué haremos?
 Anahí: dividir tareas, localizar herramientas para llevar a cabo todo lo que aún no sabemos resolver y preparar un plan de acción. 
@@ -61,12 +62,13 @@ Entropía.
 ### Qué hicimos?
 Capacitar, capacitar capacitar al equipo. Juan le soluciona unos problemas a Patri de permisos. 
 Patricia: Juan me ayudo con los permisos, los programas solo se ejecutan desde el disco C
-
+Juan: Estudio y asesoramiento de distintos blogs, videos de youtube y clases de cursada para comprender un poco mejor el back de la app.
 ### Qué haremos?
 Leer el aula y ver las clases. 
 
 ### Problemáticas?
 Problemas técnicos por doquier. 
+Juan: poca tiempo de trabajo para poder avanzar con el proyecto.
 
 ## 12/6
 ### Qué hicimos?
@@ -112,13 +114,17 @@ Actualizaciones del DRIVE, pruebas y avances django/endpoints, etc.
 ## 16/6
 ### Qué hicimos?
 Resolver problemas emergentes porque a Django le encanta tirar problemas.   
+Juan: se pudo completar el back con Django, manteniendo únicamente 3 clases: usuarios, categorías y productos (para reducir el proyecto y prestaciones) se commiteó a la rama main.
 
 ### Qué haremos?
 Ani: Eliminar ramas que no sirven. Acomodar repositorio. Continuar con los pasos que muestran en clase. 
 Patricia: ver porque no puedo migar las tablas a Django
+Juan: continuar con el estudio de vinculación entre el back y el front.
 
 ### Problemáticas?
 Patricia: creo un proyecto local con la base de datos, pero no me puedo conectar con el front en Angular
+Juan: Saturación, poco tiempo para trabajar por temas laborales, familiares.
+
 ## 17/6
 ### Qué hicimos?
 últimos ajustes en front y back, el equipo seguirá trabajando hasta el martes por consejo del profe Charleti, El sprint cierra el martes. 
@@ -133,6 +139,10 @@ Llegamos a la recta final con menos de la mitad del equipo y con un proyecto que
 Ani: actualizo la wiki, ajustes finales, los últimos comits actualizan clases, métodos y servicios para poner en funcionamientos la api y las operaciones de los productos en el carrito. Quedan los vínculos necesarios para vincular la DB que corresponde, actualmente el carrito NO carga los productos pero están declarados los métodos y las clases necesarias para hacerlo. Hay código desactivado, para permitir la navegación.
 Patricia: Dejo para seguir desarrollando la conexión de la base de datos con Django con Angular.
 
+## 19/6
+Juan: Si bien la entrega del proyecto era el 18, por aviso del profesor Carlos Charletti, intenté realizar la vinculación del proyecto con el front bajo una rama diferente "SprintFinal1erCuatri_jgsv" el cuál fué un rotundo fracaso. 
+Se sortearon algunos errores al principio, pero al resolverlos aparecieron otros, uno tras otro. Ésto sumado al cansancio y stress, llevó a que en uno de los pasos intentando resolver los errores, derivara a la rotura de la base de datos.... decidí borrar todo, importar la base desde un backup realizado el día 18-6 me permitió volver atrás y mantener django funcionando.
+Dejo la rama creada sin mergear al main, para que quede evidencia del trabajo realizado, sin éxito por el momento, pero con la puerta abierta a mejorar para la etapa siguiente.
 
 CIERRE DE SPRINT
 
