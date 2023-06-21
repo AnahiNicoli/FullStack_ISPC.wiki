@@ -144,6 +144,16 @@ Juan: Si bien la entrega del proyecto era el 18, por aviso del profesor Carlos C
 Se sortearon algunos errores al principio, pero al resolverlos aparecieron otros, uno tras otro. Ésto sumado al cansancio y stress, llevó a que en uno de los pasos intentando resolver los errores, derivara a la rotura de la base de datos.... decidí borrar todo, importar la base desde un backup realizado el día 18-6 me permitió volver atrás y mantener django funcionando.
 Dejo la rama creada sin mergear al main, para que quede evidencia del trabajo realizado, sin éxito por el momento, pero con la puerta abierta a mejorar para la etapa siguiente.
 
+##20-6
+Juan: Se adjunta en la carpeta de Backend instructivo de cómo acceder a la base de datos "0abm_et.sql",ésta es la base de datos con la que trabaja Django. Se detallan los pasos de cómo importarla y poder probar el proyecto utilizándola:
+1- En xamp abrir el phpMyAdmin.
+2- En el menú superior, ingresamos a "IMPORTAR"
+3- Damos click en el botón "Seleccionar Archivo" y allí buscamos la base de datos llamada: "0abm_et.sql"
+4- Damos click al botón "Importar" ubicado en la parte inferior de la página.
+
+Con éstos simples pasos, ya podrán tener acceso  a la base de datos con la que se desarrolló el proyecto.
+
+
 CIERRE DE SPRINT
 
 Video: https://drive.google.com/file/d/1EDV91BXbHK8BREb0pPFdyvM4yHNBVLE3/view?usp=drive_link
